@@ -47,10 +47,10 @@ healthbridge/
 
 ### Quick Setup (Automated)
 
-1. **Extract the project** to `C:\Users\05nik\healthbridge`
+1. **Extract the project** to `C:\Users\healthbridge`
 2. **Run the setup script**:
    ```cmd
-   cd "C:\Users\05nik\healthbridge"
+   cd "C:\Users\healthbridge"
    setup_windows.bat
    ```
 
@@ -58,7 +58,7 @@ healthbridge/
 
 1. **Backend Setup**:
    ```cmd
-   cd "C:\Users\05nik\healthbridge\backend"
+   cd "C:\Users\healthbridge\backend"
    python -m venv venv
    venv\Scripts\activate
    pip install -r requirements.txt
@@ -68,7 +68,7 @@ healthbridge/
 
 2. **Frontend Setup**:
    ```cmd
-   cd "C:\Users\05nik\healthbridge\frontend"
+   cd "C:\Users\healthbridge\frontend"
    npm install
    ```
 
